@@ -1,4 +1,4 @@
-# Digital Banking System (Learning Project)
+# Digital Banking System 
 
 A full-stack **demo banking application** built with Spring Boot, Spring Security, JWT, React, and MySQL.
 
